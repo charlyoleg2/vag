@@ -86,10 +86,10 @@
 		"clean_all": "run-s clean"
 	},
 	"dependencies": {
-		"@hono/node-server": "^2.1.5",
+		"@hono/node-server": "^2.1.11",
 		"fs-extra": "^11.4.1",
-		"hono": "^4.13.13",
-		"simple-git": "^4.0.2",
+		"hono": "^4.13.23",
+		"simple-git": "^4.2.1",
 		"socket.io": "^4.8.4",
 		"socket.io-client": "^4.8.4",
 		"yaml": "^2.9.1",
@@ -97,15 +97,15 @@
 	},
 	"devDependencies": {
 		"@types/fs-extra": "^11.0.4",
-		"@types/node": "^26.6.5",
+		"@types/node": "^26.6.11",
 		"@types/yargs": "^17.0.35",
-		"eslint": "^10.13.0",
-		"npm-run-all2": "^9.0.3",
-		"prettier": "^3.9.10",
+		"eslint": "^10.16.0",
+		"npm-run-all2": "^9.1.0",
+		"prettier": "^3.10.2",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.1",
+		"tsdown": "^0.23.8",
 		"typescript": "^5.9.3",
-		"typescript-eslint": "^8.71.2",
-		"vitest": "^5.0.5"
+		"typescript-eslint": "^8.74.0",
+		"vitest": "^5.1.2"
 	}
 }

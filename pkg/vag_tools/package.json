@@ -88,12 +88,12 @@
 	"dependencies": {
 		"@hono/node-server": "^2.1.11",
 		"fs-extra": "^11.4.1",
-		"hono": "^4.13.23",
-		"simple-git": "^4.2.1",
+		"hono": "^5.0.0",
+		"simple-git": "^4.3.0",
 		"socket.io": "^4.8.4",
 		"socket.io-client": "^4.8.4",
 		"yaml": "^2.9.1",
-		"yargs": "^18.2.0"
+		"yargs": "^18.2.1"
 	},
 	"devDependencies": {
 		"@types/fs-extra": "^11.0.4",
@@ -103,9 +103,9 @@
 		"npm-run-all2": "^9.1.0",
 		"prettier": "^3.10.2",
 		"shx": "^0.4.0",
-		"tsdown": "^0.23.8",
+		"tsdown": "^0.23.9",
 		"typescript": "^5.9.3",
-		"typescript-eslint": "^8.74.0",
+		"typescript-eslint": "^8.75.0",
 		"vitest": "^5.1.2"
 	}
 }

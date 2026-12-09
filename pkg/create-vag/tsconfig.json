@@ -5,6 +5,7 @@
 		"outDir": "./build",
 		"esModuleInterop": true,
 		"moduleResolution": "bundler",
+		"types": ["node"],
 		"declaration": true,
 		"sourceMap": true,
 		"skipLibCheck": true,

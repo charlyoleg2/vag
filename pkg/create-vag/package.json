@@ -28,7 +28,7 @@
 		"create-vag": "dist/create-vag-cli.js"
 	},
 	"files": [
-		"dist/create-vag-cli.js",
+		"dist/*.js",
 		"dist/template/",
 		"!dist/**/*.map",
 		"!dist/**/*.spec.*"
